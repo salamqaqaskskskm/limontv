@@ -1,0 +1,17 @@
+name = "limontv"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[[durable_objects.bindings]]
+name = "HUB"
+class_name = "Hub"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Hub"]
+
+[vars]
+# Bu tarihe kadar giren herkese rozet verilir (Bakü saati)
+ROZET_BITIS = "2027-01-01T23:59:59+04:00"
+# Bir yayını aynı anda en fazla kaç kişi izleyebilir
+MAX_IZLEYICI = "12"
